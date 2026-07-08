@@ -1,0 +1,4 @@
+# Distant Horizons LOD databases - huge, binary, regenerable
+**/DistantHorizons.sqlite
+**/DistantHorizons.sqlite-shm
+**/DistantHorizons.sqlite-wal
